@@ -1,11 +1,13 @@
 ### Skills
-|---|---|
-| Python , SQL |
-| **DB & DWH** | ClickHouse, PostgreSQL, |
+
+| Category | Tech Stack |
+| :--- | :--- |
+| **Languages** | Python, SQL |
+| **DB & DWH** | ClickHouse, PostgreSQL |
 | **Streaming & CDC** | Apache Kafka, Redpanda, Debezium, Confluent Schema Registry, Avro |
-| **DE** | dbt (dbt-core, dbt-clickhouse), Apache Airflow, Prefect |
-| Docker, Docker Compose, Kubernetes (Manifests), FastAPI, AWS (S3), HashiCorp Vault |
-| **Lib** | Pandas, NumPy, Scikit-learn, Dask, Pydantic |
+| **DE & Orchestration** | dbt (dbt-core, dbt-clickhouse), Apache Airflow, Prefect |
+| **Infra & Security** | Docker, Docker Compose, Kubernetes (Manifests), FastAPI, AWS (S3), HashiCorp Vault |
+| **Data & Validation** | Pandas, NumPy, Dask, Pydantic, Scikit-learn |
 
 ---
 
